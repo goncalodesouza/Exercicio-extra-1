@@ -10,9 +10,10 @@ body {
 }
 
 article {
+    display: block;
     width: 400px;
-    margin: 40px;
-    padding: 20px;
+    margin: auto;
+    padding: 15px;
     background-color: rgb(70, 70, 70);
     border-radius: 30px;
     box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.678);
